@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>마켓컬리 클론</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome Icon Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-row row-1">
+            <nav class="user-menu-top">
+                <a href="#">회원가입</a>
+                <span class="divider">|</span>
+                <a href="#">로그인</a>
+                <span class="divider">|</span>
+                <a href="#">고객센터</a>
+            </nav>
+        </div>
+        <div class="header-row row-2">
+            <div class="row-2-container">
+                <h1 class="logo">마켓컬리</h1>
+                <div class="menu-select">
+                    <button class="menu-button active">컬리</button>
+                    <button class="menu-button">뷰티컬리</button>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="검색어를 입력해주세요">
+                    <button type="button"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="icon-menu">
+                    <a href="#" title="지도"><i class="fas fa-map-marker-alt"></i></a>
+                    <a href="#" title="찜"><i class="fas fa-heart"></i></a>
+                    <a href="#" title="장바구니"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="header-row row-3">
+            <div class="row-3-container">
+                <div class="category-btn">
+                    <span class="hamburger"><i class="fas fa-bars"></i></span>
+                    전체 카테고리
+                </div>
+                <nav class="main-nav-links">
+                    <a href="#">신상품</a>
+                    <a href="#">베스트</a>
+                    <a href="#">알뜰쇼핑</a>
+                    <a href="#">특가/혜택</a>
+                </nav>
+                <div class="delivery-info">
+                    샛별·택배 배송안내
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="main-visual">
+            <div class="visual-image">
+                <!-- 메인 배너 이미지 링크 적용 -->
+                <img src="https://lego.kurly.com/event/2023/0911/join/coupon/pc_intro_251001.jpg" alt="메인 배너 이미지">
+            </div>
+        </div>
+
+        <div class="product-list">
+            <h2>이 상품 어때요?</h2>
+            <div class="products">
+                <!-- 상품 1: 갈비탕 -->
+                <div class="product-item">
+                    <a href="#" class="product-link">
+                        <div class="product-image-wrapper">
+                            <img src="https://product-image.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/product/image/c4d41015-d188-4c68-b3e9-36968bf2110a.jpeg" alt="갈비탕">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-name">갈비탕</p>
+                            <p class="original-price">25,900원</p>
+                            <div class="discount-info">
+                                <span class="discount-rate">20%</span>
+                                <span class="sale-price">20,720원</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- 상품 2: 동물복지 유정란 20구 -->
+                <div class="product-item">
+                    <a href="#" class="product-link">
+                        <div class="product-image-wrapper">
+                            <img src="https://product-image.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/product/image/6969f9b7-49ad-46ec-9b36-9e0cfcf4499f.jpg?v=0531" alt="동물복지 유정란 20구">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-name">동물복지 유정란 20구</p>
+                            <p class="original-price">9,900원</p>
+                            <div class="discount-info">
+                                <span class="discount-rate">10%</span>
+                                <span class="sale-price">8,910원</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 상품 3: 양념 소불고기 2종 (택1) -->
+                <div class="product-item">
+                    <a href="#" class="product-link">
+                        <div class="product-image-wrapper">
+                            <img src="https://product-image.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/product/image/78ebd69e-1cc6-482c-b056-70f5da3f0022.jpg" alt="양념 소불고기 2종 (택1)">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-name">양념 소불고기 2종 (택1)</p>
+                            <p class="original-price">18,000원</p>
+                            <div class="discount-info">
+                                <span class="discount-rate">15%</span>
+                                <span class="sale-price">15,300원</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 상품 4: 쭈꾸미 볶이 2종 (택1) -->
+                <div class="product-item">
+                    <a href="#" class="product-link">
+                        <div class="product-image-wrapper">
+                            <img src="https://product-image.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/product/image/3df368c8-e124-4d06-a9e9-af4c10d01b53.jpeg?v=0531" alt="쭈꾸미 볶이 2종 (택1)">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-name">쭈꾸미 볶이 2종 (택1)</p>
+                            <p class="original-price">12,500원</p>
+                            <div class="discount-info">
+                                <span class="discount-rate">10%</span>
+                                <span class="sale-price">11,250원</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 상품 5: 대추방울토마토 750g -->
+                <div class="product-item">
+                    <a href="#" class="product-link">
+                        <div class="product-image-wrapper">
+                            <img src="https://product-image.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/product/image/4436fdec-039d-4683-b8f3-7ebf677ad190.jpg" alt="대추방울토마토 750g">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-name">대추방울토마토 750g</p>
+                            <p class="original-price">7,000원</p>
+                            <div class="discount-info">
+                                <span class="discount-rate">5%</span>
+                                <span class="sale-price">6,650원</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 상품 6: 짬뽕 2인분 (맵기선택) -->
+                <div class="product-item">
+                    <a href="#" class="product-link">
+                        <div class="product-image-wrapper">
+                            <img src="https://product-image.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/product/image/3b416cbf-8d57-44b2-bcc6-e6d6c141160f.jpg" alt="짬뽕 2인분 (맵기선택)">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-name">짬뽕 2인분 (맵기선택)</p>
+                            <p class="original-price">14,900원</p>
+                            <div class="discount-info">
+                                <span class="discount-rate">20%</span>
+                                <span class="sale-price">11,920원</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 상품 7: 1+등급 무항생제 특란 20구 -->
+                <div class="product-item">
+                    <a href="#" class="product-link">
+                        <div class="product-image-wrapper">
+                            <img src="https://product-image.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/product/image/ef9c1429-8804-457a-8be0-70a4efd5ea61.jpg" alt="1+등급 무항생제 특란 20구">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-name">1+등급 무항생제 특란 20구</p>
+                            <p class="original-price">11,000원</p>
+                            <div class="discount-info">
+                                <span class="discount-rate">10%</span>
+                                <span class="sale-price">9,900원</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 상품 8: 무항생제 닭다리살 (정육) 500g -->
+                <div class="product-item">
+                    <a href="#" class="product-link">
+                        <div class="product-image-wrapper">
+                            <img src="https://product-image.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/product/image/8f07cafa-4640-47bf-a859-55711ea29713.jpeg" alt="무항생제 닭다리살 (정육) 500g">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-name">무항생제 닭다리살 (정육) 500g</p>
+                            <p class="original-price">10,500원</p>
+                            <div class="discount-info">
+                                <span class="discount-rate">10%</span>
+                                <span class="sale-price">9,450원</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Kurly Clone by Gemini. All rights reserved.</p>
+    </footer>
+</body>
+</html>

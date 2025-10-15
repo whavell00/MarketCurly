@@ -1,0 +1,360 @@
+/* 1. Universal Reset: 모든 요소의 여백 초기화 및 박스 모델 설정 */
+* {
+    margin: 0;
+    padding: 0;
+    /* 크기 계산을 border와 padding을 포함하도록 설정 (레이아웃 안정화) */
+    box-sizing: border-box; 
+}
+
+/* 기본 리셋 및 폰트 설정 (수정됨) */
+body {
+    font-family: 'Nanum Gothic', sans-serif;
+    /* * 리셋으로 인해 margin, padding은 사실상 불필요하나 가독성을 위해 유지 */
+    margin: 0;
+    padding: 0;
+    color: #333;
+    /* 1. body 배경색을 요청대로 흰색으로 복원 */
+    background-color: #fff; 
+    font-size: 16px; 
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 구분선 스타일 (유지) */
+.divider {
+    color: #ccc;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+/* --- 헤더 공통 (배경색 유지) --- */
+header {
+    width: 100%;
+    /* 헤더 배경을 흰색으로 명시 */
+    background-color: #fff;
+}
+
+.header-row {
+    /* 전체 max-width 1920px 유지 */
+    max-width: 1920px; 
+    width: 100%; 
+    margin: 0 auto;
+    padding: 0 10px; 
+    /* box-sizing: border-box는 Universal Reset에 포함됨 */
+}
+
+/* 1행 스타일 (유지) */
+.row-1 {
+    display: flex;
+    justify-content: flex-end; 
+    padding-top: 15px; 
+    padding-bottom: 8px; 
+}
+.user-menu-top {
+    display: flex;
+    gap: 15px; 
+    align-items: center;
+}
+.user-menu-top a {
+    font-size: 16px; 
+    color: #333;
+    padding: 0;
+}
+.user-menu-top a:last-child {
+    font-weight: bold;
+}
+
+/* --- 2행: 로고, 검색, 아이콘 (유지) --- */
+.row-2 {
+    border-bottom: 1px solid #eee;
+    padding: 20px 0;
+}
+.row-2-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    gap: 20px;
+}
+
+.logo {
+    color: #5f0080; 
+    font-size: 42px;
+    margin: 0;
+    padding: 0;
+    flex-shrink: 0; 
+}
+
+/* 메뉴 선택 버튼 (유지) */
+.menu-select {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+.menu-select .menu-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    color: #ccc; /* [수정/확인] 눌리지 않은 버튼을 회색으로 설정 */
+    transition: color 0.2s;
+    padding: 0;
+    margin: 0;
+}
+.menu-select .menu-button.active {
+    color: #5f0080; /* [수정/확인] 눌린 버튼을 보라색으로 설정 */
+}
+
+/* 검색창 (유지) */
+.search-bar {
+    max-width: 700px; 
+    flex-grow: 1; 
+    display: flex;
+    align-items: center;
+    border: 2px solid #5f0080; 
+    border-radius: 6px; 
+    height: 50px; 
+}
+.search-bar input[type="text"] {
+    flex-grow: 1;
+    border: none;
+    padding: 0 20px;
+    font-size: 18px; 
+    outline: none;
+}
+.search-bar button {
+    background-color: transparent;
+    border: none;
+    padding: 0 15px;
+    cursor: pointer;
+    color: #5f0080; 
+    font-size: 26px; 
+    height: 100%;
+}
+
+/* 아이콘 메뉴 (유지) */
+.icon-menu {
+    display: flex;
+    gap: 20px; 
+    align-items: center;
+    flex-shrink: 0;
+}
+.icon-menu a {
+    font-size: 30px;
+    padding: 0;
+    margin: 0;
+}
+
+/* --- 3행: 카테고리, 네비게이션 (유지) --- */
+.row-3 {
+    border-bottom: 1px solid #eee;
+    height: 65px; 
+}
+.row-3-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    height: 100%;
+    padding: 0;
+}
+.category-btn {
+    font-size: 20px; 
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 0;
+}
+.category-btn .hamburger {
+    margin-right: 10px;
+    font-size: 26px; 
+}
+.main-nav-links {
+    display: flex;
+    gap: 30px; 
+    align-items: center;
+}
+.main-nav-links a {
+    font-size: 20px; 
+    font-weight: 500;
+    padding: 0;
+    margin: 0;
+    transition: color 0.2s;
+}
+.main-nav-links a:hover {
+    color: #5f0080; 
+}
+.delivery-info {
+    border: 1px solid #5f0080; 
+    background-color: #fff;
+    color: #5f0080; 
+    font-size: 16px; 
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
+    font-weight: bold; 
+}
+
+/* --- 메인 콘텐츠 --- */
+main {
+    width: 100%;
+}
+.main-visual {
+    width: 100%;
+    margin-bottom: 50px;
+    /* [수정됨] main-visual의 배경을 요청된 색상(#e2caf1)으로 설정 */
+    background-color: #e2caf1; 
+}
+.visual-image {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 5px;
+}
+.main-visual img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+ 
+/* 상품 목록 영역 (4x2 그리드 레이아웃) (배경색 유지) */
+.product-list {
+    max-width: 1920px;
+    width: 100%; 
+    /* [확인] 상품 블록 전체를 중앙 정렬함 */
+    margin: 0 auto;
+    padding: 20px 10px; 
+    /* box-sizing: border-box는 Universal Reset에 포함됨 */
+    /* 상품 목록 배경을 흰색으로 명시 */
+    background-color: #fff; 
+}
+
+.product-list h2 {
+    text-align: center;
+    font-size: 38px; 
+    margin-bottom: 40px;
+}
+
+/* 상품 그리드 컨테이너 (유지) */
+.products {
+    display: grid;
+    /* 4열 레이아웃, 간격을 10px 추가하여 30px로 설정 */
+    grid-template-columns: repeat(4, 1fr); 
+    /* [확인] 상품 간의 갭 30px 유지 */
+    gap: 30px; 
+}
+
+.product-item {
+    background-color: #fff;
+    /* [수정] text-align: center 제거 (기본값) */
+    /* text-align: center; */ 
+    overflow: hidden; 
+    border-radius: 8px; 
+    
+    /* 확대(hover) 효과 요청 제거됨: transition과 position 속성 제거 */
+    /* [삭제] 불필요한 크기 속성 제거: width: 100%; */
+}
+
+/* 새롭게 추가된 링크 태그가 상품 전체 영역을 덮도록 설정 (유지) */
+.product-item a.product-link {
+    display: block;
+    height: 100%;
+}
+
+.product-image-wrapper {
+    /* 이미지 래퍼를 가운데 정렬 (이미지만 가운데 정렬) */
+    margin: 0 auto; 
+    /* 이미지 비율 1:1 유지 */
+    aspect-ratio: 1 / 1; 
+    overflow: hidden;
+    width: 100%;
+}
+
+.product-img {
+    width: 100%;
+    height: 100%;
+    /* [확인] object-fit: cover를 사용하여 컨테이너에 이미지가 딱 맞게 채워지도록 설정 */
+    object-fit: cover; 
+    display: block;
+}
+
+.product-info {
+    /* 텍스트 정보 블록 전체를 왼쪽 정렬 */
+    text-align: left; 
+    /* [수정] 수직 및 수평 패딩을 줄여 상품 아이템 크기 축소 */
+    padding: 10px 10px; /* 좌우 패딩을 15px에서 10px로 축소 */
+    /* [추가] 부모 크기에 맞추기 위해 명시적으로 100% 설정 */
+    width: 100%;
+}
+
+/* 2. 상품 이름 스타일 (수정) */
+.product-name {
+    font-weight: 800; /* bold 스타일 적용 */
+    margin: 0 0 10px 0;
+    line-height: 1.4;
+    font-size: 24px; /* 할인가(.sale-price)와 동일한 24px 적용 */
+    color: #333;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /* [수정] 부모의 text-align: left를 상속 받거나 명시적 설정 */
+    text-align: left; 
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+/* 3. 정가 스타일: 취소선 + 회색 (수정) */
+.original-price {
+    text-decoration: line-through; 
+    color: #aaa; 
+    font-size: 16px;
+    margin: 0 0 5px 0;
+    height: 20px; 
+    /* [수정] 부모의 text-align: left를 상속 받거나 명시적 설정 */
+    text-align: left; 
+}
+
+/* 4. 할인 정보 (할인율 + 할인가) (수정) */
+.discount-info {
+    display: flex;
+    align-items: baseline;
+    margin-top: 0;
+    /* [수정] flexbox 내부 아이템 왼쪽 정렬 (가운데 정렬 제거) */
+    justify-content: flex-start;
+}
+
+.discount-rate {
+    /* 할인율: 빨간색 강조 */
+    color: #fa6262; 
+    font-size: 24px;
+    font-weight: 800;
+    margin-right: 8px;
+}
+
+.sale-price {
+    /* 할인가: 볼드 + 큰 글씨 */
+    font-size: 24px;
+    font-weight: 800;
+    color: #333; 
+}
+
+/* --- 푸터 (배경색 유지) --- */
+footer {
+    padding: 30px 0;
+    margin: 0;
+    text-align: center;
+    border-top: 1px solid #eee;
+    /* 푸터 배경을 흰색으로 명시 */
+    background-color: #fff; 
+}
+footer p {
+    font-size: 16px;
+    margin: 0;
+}
